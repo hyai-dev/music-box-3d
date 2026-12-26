@@ -18,18 +18,19 @@
   </header>
 
   <div class="panel hint-panel">
-    <span>🖱️ 左键拖动旋转</span>
-    <span>滚轮缩放</span>
-    <span>右键平移</span>
-    <span>触屏单指旋转 / 双指缩放</span>
+    <span>🖱️ 空白处拖动旋转视角</span>
+    <span>🤚 拖动右侧摇杆摇响它</span>
+    <span>👆 拖动盒盖/顶部小金钮开合</span>
+    <span>滚轮缩放 · 右键平移 · 触屏可用</span>
   </div>
 
   <div class="panel control-bar">
-    <button id="btn-play" class="ctrl active" type="button">⏸ 暂停转动</button>
-    <button id="btn-rotate" class="ctrl active" type="button">🔄 自动环视</button>
+    <button id="btn-sound" class="ctrl" type="button">🔇 开启声音</button>
+    <button id="btn-play" class="ctrl" type="button">▶ 自动演奏</button>
+    <button id="btn-rotate" class="ctrl" type="button">🔄 自动环视</button>
     <button id="btn-explode" class="ctrl" type="button">💥 爆炸视图</button>
     <label class="slider-label" for="lid-angle">盒盖
-      <input id="lid-angle" type="range" min="30" max="102" step="1" value="102" />
+      <input id="lid-angle" type="range" min="0" max="102" step="1" value="102" />
       <span id="lid-value">102°</span>
     </label>
     <label class="slider-label" for="speed">速度
@@ -48,7 +49,8 @@
   <script src="vendor/three.min.js"></script>
   <script src="vendor/OrbitControls.js"></script>
   <script src="vendor/GLTFLoader.js"></script>
-  <script src="musicbox_model.js"></script>
-  <script src="main.js"></script>
+  <script src="music_data.js?v=cut2"></script>
+  <script src="musicbox_model.js?v=cut2"></script>
+  <script src="main.js?v=cut2"></script>
 </body>
 </html>
