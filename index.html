@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>八音盒 · 欢乐颂 — 实时 3D（Seed-2.2-turbo 代码生成）</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="loading">
+    <div class="spinner"></div>
+    <div id="loading-text">正在打开八音盒…</div>
+  </div>
+
+  <header class="panel title-panel">
+    <h1>八音盒 · 欢乐颂</h1>
+    <p>Blender 5.0 + Python 程序化建模 · 导出 glTF · Three.js 实时渲染</p>
+  </header>
+
+  <div class="panel hint-panel">
+    <span>🖱️ 左键拖动旋转</span>
+    <span>滚轮缩放</span>
+    <span>右键平移</span>
+    <span>触屏单指旋转 / 双指缩放</span>
+  </div>
+
+  <div class="panel control-bar">
+    <button id="btn-play" class="ctrl active" type="button">⏸ 暂停转动</button>
+    <button id="btn-rotate" class="ctrl active" type="button">🔄 自动环视</button>
+    <button id="btn-explode" class="ctrl" type="button">💥 爆炸视图</button>
+    <label class="slider-label" for="lid-angle">盒盖
+      <input id="lid-angle" type="range" min="30" max="102" step="1" value="102" />
+      <span id="lid-value">102°</span>
+    </label>
+    <label class="slider-label" for="speed">速度
+      <input id="speed" type="range" min="0.25" max="2" step="0.25" value="1" />
+      <span id="speed-value">1.0×</span>
+    </label>
+    <button id="btn-reset" class="ctrl" type="button">🎯 重置视角</button>
+  </div>
+
+  <div class="panel credit-panel">
+    模型 / 材质 / 齿轮 / 音符数据均由 Seed-2.2-turbo 写代码生成 · 配乐为程序合成 ·
+    交互库 Three.js r128（MIT）
+  </div>
+
+  <!-- 全部本地文件，无需联网；模型以 base64 内嵌，file:// 双击亦可运行 -->
+  <script src="vendor/three.min.js"></script>
+  <script src="vendor/OrbitControls.js"></script>
+  <script src="vendor/GLTFLoader.js"></script>
+  <script src="musicbox_model.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
